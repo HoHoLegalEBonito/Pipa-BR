@@ -2,5 +2,3 @@ id = "pipa_br"
 name = "Pipa BR"
 version = "0.1.0"
 description = "Mod de pipa para o Horizon"
-
-[wasm]
